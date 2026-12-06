@@ -1,4 +1,4 @@
-#Day 17 Notes – Todo List in React (Part 1)
+# Day 17 Notes – Todo List in React (Part 1)
 
 1.State for input:
 const [task, setTask] = useState("");

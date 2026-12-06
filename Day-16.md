@@ -1,4 +1,4 @@
-#Day 16 Notes – Props & State
+# Day 16 Notes – Props & State
 
 1.Props (Passing data to child component)
 

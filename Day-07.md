@@ -1,13 +1,13 @@
-##Day 7 Notes (Important Only)
+## Day 7 Notes (Important Only)
 **1. Events:
 -Events are actions that happen on the webpage (click, scroll, keypress, etc.)
 
 **2. Click Event:
-'''
+```
 element.addEventListener("click", function() {
   // code here
 });
-'''
+```
 -Waits for the user to click
 -Then runs the code inside
 
