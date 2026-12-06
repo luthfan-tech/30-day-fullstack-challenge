@@ -166,12 +166,6 @@ The next phase is depth:
 JavaScript → React → Backend → Secure Full-Stack Development.
 ```
 
-## Screenshots / Demo
-
-<!-- TODO: Optional — add screenshots of practice projects or notes -->
-
-- **Practice Snapshot:** `![Challenge Progress](path/to/screenshot-progress.png)`
-
 ---
 
 **Consistency over perfection. Build, document, test, improve.**
