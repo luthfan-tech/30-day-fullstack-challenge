@@ -15,7 +15,7 @@ understand the big picture
 Correct Next Priority
 JavaScript → React → Full-Stack Projects → Polish + Security
 
-Nexxt ahead: 
+Next ahead: 
 4-Month Full-Stack Roadmap
 (Compressed & Realistic Version)
 

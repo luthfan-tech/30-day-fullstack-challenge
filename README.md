@@ -114,6 +114,48 @@ Secure Full-Stack Applications
 - [ ] Build and deploy a secure full-stack project
 - [ ] Improve project documentation and portfolio presentation
 
+## Daily Notes (`Day-01.md` – `Day-30.md`)
+
+- [Day 01](Day-01.md) — HTML Structure
+- [Day 02](Day-02.md) — CSS Basics
+- [Day 03](Day-03.md) — Responsive CSS
+- [Day 04](Day-04.md) — Flexbox & Card Polish
+- [Day 05](Day-05.md) — Introduction to JavaScript
+- [Day 06](Day-06.md) — Functions & DOM Basics
+- [Day 07](Day-07.md) — DOM Events
+- [Day 08](Day-08.md) — Arrays, Objects & Loops
+- [Day 09](Day-09.md) — Array Methods & Objects
+- [Day 10](Day-10.md) — JS Practice (Part 01)
+- [Day 11](Day-11.md) — Add & Remove Elements
+- [Day 12](Day-12.md) — Todo List (Basic)
+- [Day 13](Day-13.md) — Improved Todo List
+- [Day 14](Day-14.md) — Local Storage + Final Todo
+- [Day 15](Day-15.md) — Introduction to React
+- [Day 16](Day-16.md) — Props & State
+- [Day 17](Day-17.md) — Todo List in React (Part 1)
+- [Day 18](Day-18.md) — React Todo (Delete + Complete)
+- [Day 19](Day-19.md) — Local Storage in React
+- [Day 20](Day-20.md) — React Components
+- [Day 21](Day-21.md) — React Router
+- [Day 22](Day-22.md) — Backend Setup (Node + Express)
+- [Day 23](Day-23.md) — MongoDB + Mongoose
+- [Day 24](Day-24.md) — How Backend Works
+- [Day 25](Day-25.md) — MongoDB + PostgreSQL
+- [Day 26](Day-26.md) — Authentication
+- [Day 27](Day-27.md) — Next.js + Tailwind
+- [Day 28](Day-28.md) — Python Backend + Final Overview
+- [Day 29](Day-29.md) — Full Conceptual Summary
+- [Day 30](Day-30.md) — Final Summary & 4-Month Roadmap
+
+## Project Structure
+
+```text
+30-day-fullstack-challenge/
+├── Day-01.md ... Day-30.md   # Daily study notes (30 Markdown files)
+├── .gitignore                # Ignores OS and editor files
+└── README.md                 # Challenge overview and daily index
+```
+
 ## Key Takeaway
 
 ```text
@@ -123,6 +165,12 @@ and a clear map of the full-stack ecosystem.
 The next phase is depth:
 JavaScript → React → Backend → Secure Full-Stack Development.
 ```
+
+## Screenshots / Demo
+
+<!-- TODO: Optional — add screenshots of practice projects or notes -->
+
+- **Practice Snapshot:** `![Challenge Progress](path/to/screenshot-progress.png)`
 
 ---
 

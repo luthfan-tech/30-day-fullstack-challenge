@@ -31,7 +31,7 @@ React works with components. App.jsx is your first component.
 code;
 
 src/App.jsx:
-'''
+```
 function App() {
   return (
     <div>
@@ -42,4 +42,4 @@ function App() {
 }
 
 export default App;
-'''
+```

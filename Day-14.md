@@ -31,7 +31,7 @@ Local Storage lets your Todo List remember data after page refresh.
 code:
 
 todo.html:
-'''
+```
 <!doctype html>
 <html lang="en">
   <head>
@@ -53,10 +53,10 @@ todo.html:
     <script src="todo.js"></script>
   </body>
 </html>
-'''
+```
 
 todo.css:
-'''
+```
 body {
   font-family: Arial, sans-serif;
   background: #612c2c;
@@ -109,10 +109,10 @@ li {
 li button {
   margin-left: 10px;
 }
-'''
+```
 
 todo.js:
-'''
+```
 const input = document.querySelector("#todoInput");
 const addBtn = document.querySelector("#addBtn");
 const todoList = document.querySelector("#todoList");
@@ -186,4 +186,4 @@ clearBtn.addEventListener("click", function () {
 // Load todos on start
 renderTodos();
 
-'''
+```
